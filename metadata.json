@@ -1,0 +1,6 @@
+{
+  "name": "Hostel Room Allocator",
+  "description": "Academic hostel room allocation portal with live bed availability, AI search optimization (A*, GBFS, UCS, BFS), admin approvals, and atomic room swaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
